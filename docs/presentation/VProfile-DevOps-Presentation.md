@@ -13,7 +13,7 @@ wall of text · limitations are stated on the slide, not hidden in speaker notes
 > **VProfile DevSecOps Platform on Amazon EKS**
 > Terraform · Jenkins · Kubernetes · Vault · Prometheus · Velero
 >
-> ALnaqib — DevOps Engineer
+> Yousef Salem — DevOps Engineer
 
 *Visual:* the high-level architecture diagram, faded, as a background.
 

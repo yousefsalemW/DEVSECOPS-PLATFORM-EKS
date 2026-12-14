@@ -498,7 +498,7 @@ Deliberately out of scope — these need judgement or account access, not a diff
 |---|---|
 | **Deleting `alnaqib/vprofile-app:1.0` from Docker Hub** | Registry action, not a repository change. **Still required** — see Repair 2 |
 | **Arabic comments in `DEVSECOPS-PLATFORM-EKS`** (6 files, incl. `.trivyignore`) | Translating the CVE acceptance justifications changes the meaning of security decisions. You should write those, not me — but they are the most valuable ones to have in English, because they are the evidence that risk acceptance was deliberate |
-| **LICENSE files** for 5 repositories | A licence choice is yours. Copy `Alnaqib-s-Journey/LICENSE` |
+| **LICENSE files** for 5 repositories | A licence choice is yours. Copy `Yousef-Salem-Journey/LICENSE` |
 | **Branch protection / PR workflow** | GitHub settings, not files. **8 of 11 postings** in the market sample asked for collaboration and your repositories currently show none |
 | **`k8s-ha-security-groups.html`** (Flannel + 2 workers vs the real Calico + 3) | Deleting a file you may still want is your call. Delete, or add a header stating it does not describe this build |
 | **CV changes** | Untouched, as instructed. `BASE_CV_v2` remains a **DRAFT**; `BASE_CV_v1` remains **ACTIVE** |

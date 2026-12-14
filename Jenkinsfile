@@ -1,6 +1,6 @@
 // =============================================================================
 //  DEVSECOPS-PLATFORM-EKS — Quality/Build/Scan/Push Pipeline
-//  ALnaqib · DevOps Engineer
+//  Yousef Salem · DevOps Engineer
 //
 //  Stages:  Init → Maven Verify → SonarQube (+ quality gate) → Build
 //           → Trivy Scan (+ SBOM) → ECR Login → Tag → Push → Verify → Cleanup

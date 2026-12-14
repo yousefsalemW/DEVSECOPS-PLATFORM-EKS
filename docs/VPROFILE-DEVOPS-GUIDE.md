@@ -169,7 +169,7 @@ container builds, a Helm chart, two CI/CD pipelines, and platform installation s
 ### 5.1 AWS
 
 Single region `eu-west-3` (Paris), single account. All resources carry default tags applied at the
-provider level: `Project=vprofile`, `ManagedBy=Terraform`, `Owner=ALnaqib`.
+provider level: `Project=vprofile`, `ManagedBy=Terraform`, `Owner=Yousef Salem`.
 
 ### 5.2 VPC
 

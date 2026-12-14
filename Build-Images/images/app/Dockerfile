@@ -17,7 +17,7 @@ RUN set -eux; p=src/main/resources/application.properties; \
     sed -i "s#rabbitmq.address=rmq01#rabbitmq.address=${RMQ_HOST}#"           "$p"; \
     mvn -q -B clean package -DskipTests
 FROM tomcat:9.0-jre11-temurin-jammy
-LABEL maintainer="ALnaqib" org.opencontainers.image.title="vprofile-app"
+LABEL maintainer="Yousef Salem" org.opencontainers.image.title="vprofile-app"
 RUN apt-get update && apt-get upgrade -y && rm -rf /var/lib/apt/lists/*
 RUN rm -rf /usr/local/tomcat/webapps/*
 COPY --from=build /workspace/target/vprofile-v2.war /usr/local/tomcat/webapps/ROOT.war

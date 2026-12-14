@@ -266,4 +266,4 @@ export VAULT_TOKEN='<root token>' && bash platform/vault-configure.sh
 
 ---
 
-**ALnaqib** — DevOps Engineer · [GitHub](https://github.com/yousefsalemW) · [LinkedIn](https://linkedin.com/in/yousef-salem-1a5757401)
+**Yousef Salem** — DevOps Engineer · [GitHub](https://github.com/yousefsalemW) · [LinkedIn](https://linkedin.com/in/yousef-salem-1a5757401)

@@ -11,7 +11,7 @@ provider "aws" {
     tags = {
       Project   = "vprofile"
       ManagedBy = "Terraform"
-      Owner     = "ALnaqib"
+      Owner     = "Yousef Salem"
     }
   }
 }

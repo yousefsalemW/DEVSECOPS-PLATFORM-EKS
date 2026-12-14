@@ -1,5 +1,5 @@
 # =====================================================================
-#  VProfile — Trivy accepted/ignored CVEs  (موثّق — ALnaqib)
+#  VProfile — Trivy accepted/ignored CVEs  (موثّق — Yousef Salem)
 #  نستثني فقط: (أ) غير منطبقة فعليًا، أو (ب) مفيش fix على Tomcat 9/javax
 #  (يحتاج Jakarta/Spring 6 = Tomcat 10 = migration منفصل).
 # =====================================================================

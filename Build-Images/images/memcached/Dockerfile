@@ -1,5 +1,5 @@
 FROM memcached:1.6.38-alpine
-LABEL maintainer="ALnaqib" org.opencontainers.image.title="vprofile-mc"
+LABEL maintainer="Yousef Salem" org.opencontainers.image.title="vprofile-mc"
 USER root
 RUN apk update && apk upgrade --no-cache
 USER memcache
